@@ -1,0 +1,9 @@
+LICENSE
+README.md
+pyproject.toml
+setup.py
+secmeasure/__init__.py
+secmeasure_evil.egg-info/PKG-INFO
+secmeasure_evil.egg-info/SOURCES.txt
+secmeasure_evil.egg-info/dependency_links.txt
+secmeasure_evil.egg-info/top_level.txt
